@@ -1,4 +1,3 @@
-
 import Lean
 
 namespace LMLM.Meta
